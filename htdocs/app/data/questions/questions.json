@@ -18,41 +18,41 @@
                         {
                             "label": "Sydney",
                             "values": [
-                                "43.5",
-                                "45.5",
-                                "61"
+                                "~43.5",
+                                "~45.5",
+                                "~61"
                             ]
                         },
                         {
                             "label": "Melbourne",
                             "values": [
-                                "42.5",
-                                "48.5",
-                                "63.5"
+                                "~42.5",
+                                "~48.5",
+                                "~63.5"
                             ]
                         },
                         {
                             "label": "Brisbane",
                             "values": [
-                                "34.5",
-                                "53",
-                                "55.5"
+                                "~34.5",
+                                "~53",
+                                "~55.5"
                             ]
                         },
                         {
                             "label": "Adelaide",
                             "values": [
-                                "35",
-                                "50",
-                                "49.5"
+                                "~35",
+                                "~50",
+                                "~49.5"
                             ]
                         },
                         {
                             "label": "Hobart",
                             "values": [
-                                "39",
-                                "54.5",
-                                "63"
+                                "~39",
+                                "~54.5",
+                                "~63"
                             ]
                         }
                     ],
@@ -93,40 +93,40 @@
                         {
                             "label": "Visitors staying on cruise ships",
                             "values": [
-                                "0.25",
-                                "0.5",
-                                "0.25",
-                                "0.5",
-                                "1",
-                                "1.25",
-                                "1.5",
-                                "2"
+                                "~0.25",
+                                "~0.5",
+                                "~0.25",
+                                "~0.5",
+                                "~1",
+                                "~1.25",
+                                "~1.5",
+                                "~2"
                             ]
                         },
                         {
                             "label": "Visitors staying on island",
                             "values": [
-                                "0.75",
-                                "0.75",
-                                "1.25",
-                                "1.5",
-                                "1.5",
-                                "1.5",
-                                "1.25",
-                                "1.5"
+                                "~0.75",
+                                "~0.75",
+                                "~1.25",
+                                "~1.5",
+                                "~1.5",
+                                "~1.5",
+                                "~1.25",
+                                "~1.5"
                             ]
                         },
                         {
                             "label": "Total",
                             "values": [
-                                "1",
-                                "1.25",
-                                "1.5",
-                                "2",
-                                "2.5",
-                                "2.75",
-                                "2.75",
-                                "3.5"
+                                "~1",
+                                "~1.25",
+                                "~1.5",
+                                "~2",
+                                "~2.5",
+                                "~2.75",
+                                "~2.75",
+                                "~3.5"
                             ]
                         }
                     ],
@@ -312,34 +312,34 @@
                         {
                             "label": "Washing machine",
                             "values": [
-                                "40",
-                                "60",
-                                "70",
-                                "65",
-                                "70",
-                                "75"
+                                "~40",
+                                "~60",
+                                "~70",
+                                "~65",
+                                "~70",
+                                "~75"
                             ]
                         },
                         {
                             "label": "Refrigerator",
                             "values": [
-                                "2",
-                                "55",
-                                "90",
-                                "100",
-                                "100",
-                                "100"
+                                "~2",
+                                "~55",
+                                "~90",
+                                "~100",
+                                "~100",
+                                "~100"
                             ]
                         },
                         {
                             "label": "Vacuum cleaner",
                             "values": [
-                                "30",
-                                "50",
-                                "70",
-                                "90",
-                                "100",
-                                "100"
+                                "~30",
+                                "~50",
+                                "~70",
+                                "~90",
+                                "~100",
+                                "~100"
                             ]
                         }
                     ],
@@ -358,12 +358,12 @@
                         {
                             "label": "Hours per week",
                             "values": [
-                                "50",
-                                "35",
-                                "20",
-                                "15",
-                                "15",
-                                "12"
+                                "~50",
+                                "~35",
+                                "~20",
+                                "~15",
+                                "~15",
+                                "~12"
                             ]
                         }
                     ],
@@ -438,10 +438,11 @@
                 "The number of gates will increase from 8 (gates 1–8) to 18 (gates 1–18), arranged in a Y shape with two new branches to the north-west and north-east.",
                 "The walkway between the gates will be replaced by a sky train.",
                 "Shops will be added between the departures hall and the gates.",
-                "A bag drop will be added in the departures area next to check-in.",
+                "Check-in will move from the left side to the right side of the departures hall, and a bag drop will be added on the left side, where check-in is now.",
                 "The café in departures will be moved to the bottom-left corner of the departures area.",
                 "In arrivals, a café, an ATM and a car hire facility will be added; the arrivals area will be extended with a small extension for car hire.",
-                "Unchanged: security and passport control in departures, passport control and customs in arrivals, check-in, and the departures and arrivals entrances."
+                "The departures hall and the arrivals hall will each have two doors instead of one.",
+                "Unchanged: security and passport control in departures, passport control and customs in arrivals."
             ],
             "process_steps": []
         }
@@ -502,7 +503,7 @@
             "tables": [],
             "chart_type": "map",
             "map_changes": [
-                "All factories are replaced by housing.",
+                "All the factories are removed; the area will have housing, shops, a medical centre, a school and a playground instead.",
                 "A new roundabout is constructed at the southern junction on the main road.",
                 "A new road is added branching northwest from the central roundabout, lined with housing.",
                 "Shops are built to the southwest of the central roundabout.",
@@ -629,57 +630,57 @@
                         {
                             "label": "Food",
                             "values": [
-                                "35",
-                                "17"
+                                "~35",
+                                "~17"
                             ]
                         },
                         {
                             "label": "Housing",
                             "values": [
-                                "10",
-                                "19"
+                                "~10",
+                                "~19"
                             ]
                         },
                         {
                             "label": "Fuel and power",
                             "values": [
-                                "6",
-                                "4"
+                                "~6",
+                                "~4"
                             ]
                         },
                         {
                             "label": "Clothing and footware",
                             "values": [
-                                "10",
-                                "5"
+                                "~10",
+                                "~5"
                             ]
                         },
                         {
                             "label": "Household goods",
                             "values": [
-                                "8",
-                                "8"
+                                "~8",
+                                "~8"
                             ]
                         },
                         {
                             "label": "Personal goods",
                             "values": [
-                                "8",
-                                "4"
+                                "~8",
+                                "~4"
                             ]
                         },
                         {
                             "label": "Transport",
                             "values": [
-                                "8",
-                                "14"
+                                "~8",
+                                "~14"
                             ]
                         },
                         {
                             "label": "Leisure",
                             "values": [
-                                "9",
-                                "22"
+                                "~9",
+                                "~22"
                             ]
                         }
                     ],
@@ -719,27 +720,27 @@
                         {
                             "label": "Closures",
                             "values": [
-                                "6400",
-                                "5900",
-                                "7200",
-                                "6500",
-                                "600",
-                                "5200",
-                                "5000",
-                                "5200"
+                                "~6400",
+                                "~5900",
+                                "~7200",
+                                "~6500",
+                                "~600",
+                                "~5200",
+                                "~5000",
+                                "~5200"
                             ]
                         },
                         {
                             "label": "Openings",
                             "values": [
-                                "8500",
-                                "3900",
-                                "5000",
-                                "6200",
-                                "4000",
-                                "4000",
-                                "4200",
-                                "3000"
+                                "~8500",
+                                "~3900",
+                                "~5000",
+                                "~6200",
+                                "~4000",
+                                "~4000",
+                                "~4200",
+                                "~3000"
                             ]
                         }
                     ],
@@ -786,53 +787,53 @@
                         {
                             "label": "Philippines",
                             "values": [
-                                "32",
-                                "34",
-                                "48",
-                                "45",
-                                "42",
-                                "45",
-                                "50",
-                                "55"
+                                "~32",
+                                "~34",
+                                "~48",
+                                "~45",
+                                "~42",
+                                "~45",
+                                "~50",
+                                "~55"
                             ]
                         },
                         {
                             "label": "Malaysia",
                             "values": [
-                                "30",
-                                "40",
-                                "45",
-                                "60",
-                                "70",
-                                "75",
-                                "80",
-                                "83"
+                                "~30",
+                                "~40",
+                                "~45",
+                                "~60",
+                                "~70",
+                                "~75",
+                                "~80",
+                                "~83"
                             ]
                         },
                         {
                             "label": "Thailand",
                             "values": [
-                                "18",
-                                "23",
-                                "30",
-                                "30",
-                                "32",
-                                "33",
-                                "40",
-                                "49"
+                                "~18",
+                                "~23",
+                                "~30",
+                                "~30",
+                                "~32",
+                                "~33",
+                                "~40",
+                                "~49"
                             ]
                         },
                         {
                             "label": "Indonesia",
                             "values": [
-                                "14",
-                                "17",
-                                "25",
-                                "30",
-                                "43",
-                                "52",
-                                "60",
-                                "63"
+                                "~14",
+                                "~17",
+                                "~25",
+                                "~30",
+                                "~43",
+                                "~52",
+                                "~60",
+                                "~63"
                             ]
                         }
                     ],
@@ -878,41 +879,41 @@
                         {
                             "label": "Less than $25,000",
                             "values": [
-                                "25",
-                                "28.5",
-                                "28"
+                                "~25",
+                                "~28.5",
+                                "~28"
                             ]
                         },
                         {
                             "label": "$25,000–$49,999",
                             "values": [
-                                "27",
-                                "29.5",
-                                "28.5"
+                                "~27",
+                                "~29.5",
+                                "~28.5"
                             ]
                         },
                         {
                             "label": "$50,000–$74,999",
                             "values": [
-                                "21",
-                                "21",
-                                "21"
+                                "~21",
+                                "~21",
+                                "~21"
                             ]
                         },
                         {
                             "label": "$75,000–$99,999",
                             "values": [
-                                "14.5",
-                                "14",
-                                "15"
+                                "~14.5",
+                                "~14",
+                                "~15"
                             ]
                         },
                         {
                             "label": "$100,000 or more",
                             "values": [
-                                "29.5",
-                                "27.5",
-                                "33"
+                                "~29.5",
+                                "~27.5",
+                                "~33"
                             ]
                         }
                     ],
@@ -984,52 +985,52 @@
                         {
                             "label": "Copper",
                             "values": [
-                                "2",
-                                "1",
-                                "0.5",
-                                "0.5",
-                                "-0.5",
-                                "-0.5",
-                                "1",
-                                "1",
-                                "1",
-                                "0.5",
-                                "0.5",
-                                "1.5"
+                                "~2",
+                                "~1",
+                                "~0.5",
+                                "~0.5",
+                                "~-0.5",
+                                "~-0.5",
+                                "~1",
+                                "~1",
+                                "~1",
+                                "~0.5",
+                                "~0.5",
+                                "~1.5"
                             ]
                         },
                         {
                             "label": "Nickel",
                             "values": [
-                                "6",
-                                "4",
-                                "1",
-                                "1",
-                                "0.5",
-                                "-3",
-                                "-1",
-                                "-1",
-                                "-1",
-                                "-2",
-                                "1",
-                                "1"
+                                "~6",
+                                "~4",
+                                "~1",
+                                "~1",
+                                "~0.5",
+                                "~-3",
+                                "~-1",
+                                "~-1",
+                                "~-1",
+                                "~-2",
+                                "~1",
+                                "~1"
                             ]
                         },
                         {
                             "label": "Zinc",
                             "values": [
-                                "1",
-                                "3",
-                                "2",
-                                "1.5",
-                                "1",
-                                "-1",
-                                "-0.5",
-                                "-0.5",
-                                "-0.5",
-                                "-1",
-                                "1.5",
-                                "2"
+                                "~1",
+                                "~3",
+                                "~2",
+                                "~1.5",
+                                "~1",
+                                "~-1",
+                                "~-0.5",
+                                "~-0.5",
+                                "~-0.5",
+                                "~-1",
+                                "~1.5",
+                                "~2"
                             ]
                         }
                     ],
@@ -1079,51 +1080,51 @@
                         {
                             "label": "Film club",
                             "values": [
-                                "64",
-                                "62",
-                                "60",
-                                "64",
-                                "66"
+                                "~64",
+                                "~62",
+                                "~60",
+                                "~64",
+                                "~66"
                             ]
                         },
                         {
                             "label": "Martial arts",
                             "values": [
-                                "36",
-                                "32",
-                                "38",
-                                "34",
-                                "36"
+                                "~36",
+                                "~32",
+                                "~38",
+                                "~34",
+                                "~36"
                             ]
                         },
                         {
                             "label": "Amateur dramatics",
                             "values": [
-                                "26",
-                                "28",
-                                "20",
-                                "14",
-                                "6"
+                                "~26",
+                                "~28",
+                                "~20",
+                                "~14",
+                                "~6"
                             ]
                         },
                         {
                             "label": "Table tennis",
                             "values": [
-                                "16",
-                                "20",
-                                "20",
-                                "36",
-                                "54"
+                                "~16",
+                                "~20",
+                                "~20",
+                                "~36",
+                                "~54"
                             ]
                         },
                         {
                             "label": "Musical performances",
                             "values": [
-                                "0",
-                                "0",
-                                "12",
-                                "16",
-                                "18"
+                                "~0",
+                                "~0",
+                                "~12",
+                                "~16",
+                                "~18"
                             ]
                         }
                     ],
@@ -1166,9 +1167,9 @@
                 "The public beach on the south side of the headland is now a private beach for the hotel.",
                 "The dock now has an extra pier, so there is more space for passenger ferries.",
                 "The marina (private yachts) and fishing boats have swapped places: fishing boats are now in the northern basin and the marina is in the southern basin.",
-                "The southern car park has been reduced and a second showers & toilets block has been built next to it.",
+                "A second showers & toilets block has been built just north of the southern car park. The car park is the same size, but it is now reached directly from the main road instead of from the road to the lifeboat station.",
                 "Cafés & shops have been built next to the lifeboat station on the road.",
-                "The road to the headland now has a roundabout leading to the hotel.",
+                "A new branch of the road to the lifeboat station now leads to the hotel.",
                 "Unchanged: main road on the west, the northern showers & toilets and car park, the public beach in the north-east, the lifeboat station and passenger ferries."
             ],
             "process_steps": []
@@ -1188,7 +1189,7 @@
         "image_file": "cambridge-19-test-3-task-1.png",
         "extracted_data": {
             "notes": [
-                "Carbon dioxide is also released during harvesting and pre-processing.",
+                "The only stage shown releasing carbon dioxide is the use of ethanol in cars, trucks and planes.",
                 "The process is a cycle."
             ],
             "title": "Biofuel production: how ethanol is made",
@@ -1267,22 +1268,22 @@
                         {
                             "label": "Ballet",
                             "values": [
-                                "600",
-                                "300"
+                                "~600",
+                                "~300"
                             ]
                         },
                         {
                             "label": "Tap",
                             "values": [
-                                "450",
-                                "420"
+                                "~450",
+                                "~420"
                             ]
                         },
                         {
                             "label": "Modern",
                             "values": [
-                                "300",
-                                "520"
+                                "~300",
+                                "~520"
                             ]
                         }
                     ],
@@ -1544,16 +1545,16 @@
                         {
                             "label": "Loans",
                             "values": [
-                                "15,800",
-                                "19,000",
-                                "19,000",
-                                "20,700",
-                                "21,000",
-                                "20,700",
-                                "19,700",
-                                "20,700",
-                                "21,300",
-                                "21,700"
+                                "~15,800",
+                                "~19,000",
+                                "~19,000",
+                                "~20,700",
+                                "~21,000",
+                                "~20,700",
+                                "~19,700",
+                                "~20,700",
+                                "~21,300",
+                                "~21,700"
                             ]
                         }
                     ],
@@ -1635,37 +1636,37 @@
                         {
                             "label": "Manufacturing",
                             "values": [
-                                "15",
-                                "20",
-                                "17",
-                                "13"
+                                "~15",
+                                "~20",
+                                "~17",
+                                "~13"
                             ]
                         },
                         {
                             "label": "Retail",
                             "values": [
-                                "6",
-                                "10",
-                                "15",
-                                "16"
+                                "~6",
+                                "~10",
+                                "~15",
+                                "~16"
                             ]
                         },
                         {
                             "label": "Agriculture",
                             "values": [
-                                "6",
-                                "3",
-                                "3",
-                                "2"
+                                "~6",
+                                "~3",
+                                "~3",
+                                "~2"
                             ]
                         },
                         {
                             "label": "Healthcare",
                             "values": [
-                                "2",
-                                "5",
-                                "11",
-                                "16"
+                                "~2",
+                                "~5",
+                                "~11",
+                                "~16"
                             ]
                         }
                     ],
@@ -1705,7 +1706,7 @@
                 "The two staff dining rooms have been replaced by a take away food counter and a coffee bar.",
                 "A salad bar has been added along the left (west) wall of the seating area.",
                 "The bin has been replaced by recycling bins on the right (east) wall.",
-                "A new door on the south side leads outside, where outdoor seating (tables and chairs) has been added along the building.",
+                "Two new doors on the south side lead outside, where outdoor seating (tables and chairs) has been added along the building.",
                 "A barbecue has been added outside at the bottom-left corner.",
                 "Unchanged: the kitchen, the main tables and chairs area, the toilets and the entrance doors."
             ],

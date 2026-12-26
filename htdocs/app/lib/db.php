@@ -90,7 +90,7 @@ function is_duplicate_key(Throwable $e): bool
 
 // ---- Upgrade skema: kolom yang ditambahkan setelah instalasi pertama ----
 
-const SCHEMA_VERSION = 4;
+const SCHEMA_VERSION = 5;
 
 /** Aman dijalankan berulang (dipakai /install dan ensure_schema). */
 function upgrade_schema(): void
@@ -113,6 +113,10 @@ function upgrade_schema(): void
     if (!in_array('studentName', $cols, true)) {
         db()->exec('ALTER TABLE `submission` ADD COLUMN `studentName` varchar(100) DEFAULT NULL, ADD KEY `Submission_userId_studentName_idx` (`userId`, `studentName`)');
     }
+
+    // v5: data grafik bawaan dibetulkan (angka perkiraan bertanda ~, fakta lima peta/diagram).
+    require_once APP_DIR . '/lib/questions.php';
+    refresh_builtin_question_data();
 }
 
 /** Upgrade otomatis sekali per versi skema (penanda di upload_dir), jadi tidak perlu membuka /install setelah update. */
